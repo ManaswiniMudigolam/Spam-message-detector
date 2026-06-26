@@ -73,6 +73,6 @@ Future Improvements
 
 Author
 
-M.Dhishitha
+Manaswini.M
 
-Int Mtech Data science Student
+B tech AIML student
